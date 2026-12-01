@@ -22,7 +22,7 @@
 
 Data Science · Network Analysis · Product Strategy (Cornell DTI) · Web Design & Programming · Python Programming
 
-**Next up (Spring 2027):** Advanced Data Analytics · Agentic AI Architecture · Linear Algebra · Data and Society
+**Next Semester (Spring 2027):** Advanced Data Analytics · Agentic AI Architecture · Linear Algebra · Data and Society
 
 ### Connect
 
