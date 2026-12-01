@@ -1,6 +1,6 @@
-## Hi, I'm Hannah 👋
+## Hannah Renner
 
-I study **Information Science** (data science concentration) and **Communication** at Cornell. I like taking messy data and real user conversations and turning them into something people can use, whether that's a regression that answers a policy question or a prototype people can tap through.
+**Information Science** (data science concentration) and **Communication** at Cornell. Below are my data analysis, product, and web projects.
 
 ### Featured work
 
